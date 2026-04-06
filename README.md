@@ -1,8 +1,3 @@
-这是一份为您量身定制的中文版 `README.md` 文档。我基于原版的英文结构进行了深度的本地化翻译，并在页首醒目的位置植入了您的个人网站链接，同时在文末详细保留并高亮了对原作者及相关开源项目的鸣谢。
-
-您可以直接复制以下内容，保存为 `README.md` 并上传到您的 GitHub 仓库中：
-
-```markdown
 # 🌸 Mizuki 博客主题
 
 <img align='right' src='logo.png' width='200px' alt="Mizuki logo">
